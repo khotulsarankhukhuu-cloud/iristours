@@ -81,11 +81,11 @@ window.IRIS_SITE_CONFIG = {
     websiteUrl: 'http://www.iristours.mn',
     touristPolicePhone: '+976 7010-8643',
     officeAddress: {
-      en: 'Flower Hotel West Wing 100A, Zaluuchuud Street-1, Bayanzurkh District-18, Central Post Office-655/13, Ulaanbaatar 15160, Mongolia',
-      ja: 'モンゴル国ウランバートル市 バヤンズルフ区18ホロー ザルーチュード通り1 フラワーホテル西棟100A (Central Post Office-655/13, Ulaanbaatar 15160)',
-      mn: 'Монгол Улс, Улаанбаатар хот 15160, Баянзүрх дүүрэг 18-р хороо, Залуучуудын гудамж-1, Флавер зочид буудал баруун жигүүр 100A (Ш/Х 655/13)'
+      en: 'Flower Hotel West Wing 100A, Zaluuchuud Street-18, Bayanzurkh District-1, Central Post Office-655/13, Ulaanbaatar 15160, Mongolia',
+      ja: 'モンゴル国ウランバートル市 バヤンズルフ区1ホロー ザルーチュード通り18 フラワーホテル西棟100A (Central Post Office-655/13, Ulaanbaatar 15160)',
+      mn: 'Монгол Улс, Улаанбаатар хот 15160, Баянзүрх дүүрэг 1-р хороо, Залуучуудын гудамж-18, Флавер зочид буудал баруун жигүүр 100A (Ш/Х 655/13)'
     },
-    clipboardAddress: 'Central Post Office-655/13, Ulaanbaatar 15160, Flower Hotel West Wing 100A, Zaluuchuud street-1, Bayanzurkh district-18, Ulaanbaatar, MONGOLIA',
+    clipboardAddress: 'Central Post Office-655/13, Ulaanbaatar 15160, Flower Hotel West Wing 100A, Zaluuchuud street-18, Bayanzurkh district-1, Ulaanbaatar, MONGOLIA',
     officeCoords: {
       lat: 47.9246,
       lng: 106.9378
@@ -1774,7 +1774,7 @@ window.IRIS_SITE_CONFIG = {
       },
       footer: {
         brandDesc: 'Iris Tours LLC — Licensed Mongolian tour operator since 2000. Crafting unforgettable journeys across the steppes, Gobi Desert, Lake Khuvsgul, and Altai Mountains.',
-        office: 'Ulaanbaatar Office: Flower Hotel West Wing 100A, Zaluuchuud Street-1, Bayanzurkh District-18, Mongolia',
+        office: 'Ulaanbaatar Office: Flower Hotel West Wing 100A, Zaluuchuud Street-18, Bayanzurkh District-1, Mongolia',
         regionsHeading: 'Expedition Regions',
         resourcesHeading: 'Traveler Field Resources',
         emergencyHeading: 'Mongolia Emergency Support',
@@ -1837,10 +1837,10 @@ window.IRIS_SITE_CONFIG = {
     ja: {
       nav: {
         destinations: '観光地・名所',
-        expeditions: '遠征・ツアー',
+        expeditions: 'モデルツアー',
         planner: '旅程プランナー',
-        culture: '遊牧文化とゲル',
-        aboutUs: '私たちについて',
+        culture: '遊牧民文化',
+        aboutUs: 'アイリスツアーズは。。。',
         bookExpedition: 'ツアーを予約する'
       },
       hero: {
@@ -1975,7 +1975,7 @@ window.IRIS_SITE_CONFIG = {
       },
       footer: {
         brandDesc: '2000年11月設立・アイリスツアーズ（Iris Tours LLC）。ゴビ砂漠、フブスグル湖、アルタイ山脈まで、一生の思い出をモンゴルでお届けします。',
-        office: 'ウランバートル本社: Flower Hotel West Wing 100A, Zaluuchuud street-1, Bayanzurkh district-18, Ulaanbaatar 15160, Mongolia',
+        office: 'ウランバートル本社: Flower Hotel West Wing 100A, Zaluuchuud street-18, Bayanzurkh district-1, Ulaanbaatar 15160, Mongolia',
         regionsHeading: '探索地域',
         resourcesHeading: '旅行者向けツール',
         emergencyHeading: '緊急連絡先（モンゴル国内）',
@@ -2176,7 +2176,7 @@ window.IRIS_SITE_CONFIG = {
       },
       footer: {
         brandDesc: 'Айрис Турс ХХК (2000 оноос хойш) — Говь, Хөвсгөл нуур, Алтайн нуруугаар хийх мартагдашгүй аялал. Нүүдэлчдийн өв соёл, онгон байгалийг танд мэдрүүлнэ.',
-        office: 'Улаанбаатар хот: Баянзүрх дүүрэг 18-р хороо, Залуучуудын гудамж-1, Флавер зочид буудал баруун жигүүр 100A',
+        office: 'Улаанбаатар хот: Баянзүрх дүүрэг 1-р хороо, Залуучуудын гудамж-18, Флавер зочид буудал баруун жигүүр 100A',
         regionsHeading: 'Аяллын бүсүүд',
         resourcesHeading: 'Аялагчийн хэрэгслүүд',
         emergencyHeading: 'Яаралтай тусламжийн дугаарууд',

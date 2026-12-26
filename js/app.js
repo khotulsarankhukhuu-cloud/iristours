@@ -1792,7 +1792,7 @@
     const copyAddrBtn = document.getElementById('copy-address-btn');
     if (copyAddrBtn) {
       copyAddrBtn.addEventListener('click', function () {
-        const addrToCopy = BUSINESS.clipboardAddress || pickText(BUSINESS.officeAddress, state.language) || 'Flower Hotel West Wing 100A, Zaluuchuud street-1, Bayanzurkh district-18, Ulaanbaatar 15160, Mongolia';
+        const addrToCopy = BUSINESS.clipboardAddress || pickText(BUSINESS.officeAddress, state.language) || 'Flower Hotel West Wing 100A, Zaluuchuud street-18, Bayanzurkh district-1, Ulaanbaatar 15160, Mongolia';
         if (navigator.clipboard) {
           navigator.clipboard.writeText(addrToCopy);
         }
